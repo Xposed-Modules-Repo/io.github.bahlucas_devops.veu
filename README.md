@@ -68,14 +68,5 @@
 - **Release:** builds estáveis.
 - **Pre-release:** betas. No LSPosed, ligue beta updates para recebê-los.
 
-## 🚫 O que o Véu NÃO faz · What Véu does NOT do
 
-O Véu protege privacidade. Ele **não** falsifica Play Integrity, key attestation ou resultados de detecção de root, e **não** esconde root, LSPosed ou Zygisk.
 
----
-
-<div align="center">
-
-**🕵️ Véu** · https://veuprivacidade.com.br
-
-</div>
