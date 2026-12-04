@@ -1,1 +1,0 @@
-Per-app privacy: each app sees its own device identity (IDs, profile, region), coherent across Java, native code and shell.
