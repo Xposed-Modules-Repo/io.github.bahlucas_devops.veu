@@ -1,72 +1,97 @@
-<div align="center">
+<!-- ============================================================
+     Véu — Seletor de idioma (EN / PT-BR / ES) · padrão EN
+     Drop-in: cole o <style>, o botão e o <script> na sua página.
+     1) Marque cada texto traduzível com data-i18n="chave"
+        OU use blocos por idioma: data-lang="en|pt|es"
+     Este switcher suporta OS DOIS modos.
+     ============================================================ -->
 
-# 🕵️ Véu
-
-### Per-app privacy for rooted Android · Privacidade por app para Android com root
-**LSPosed + Zygisk**
-
-[![Release](https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.bahlucas_devops.veu?label=release&color=6c5ce7)](https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest)
-[![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white)](#requisitos--requirements)
-[![LSPosed](https://img.shields.io/badge/LSPosed-API%20101%2B-00b894)](https://github.com/LSPosed/LSPosed)
-[![Site](https://img.shields.io/badge/site-veuprivacidade.com.br-0984e3)](https://veuprivacidade.com.br)
-
-**🎁 Teste grátis por 1 hora — sem cartão. Experimente no seu próprio aparelho.**
-
+<!-- 1. BOTÃO DE BANDEIRAS (coloque onde quiser, ex: topo/header) -->
+<div class="veu-lang" role="group" aria-label="Language">
+  <button type="button" class="veu-lang__btn" data-set-lang="en" aria-label="English">🇺🇸 <span>EN</span></button>
+  <button type="button" class="veu-lang__btn" data-set-lang="pt" aria-label="Português (Brasil)">🇧🇷 <span>PT</span></button>
+  <button type="button" class="veu-lang__btn" data-set-lang="es" aria-label="Español">🇪🇸 <span>ES</span></button>
 </div>
 
----
+<!-- 2. ESTILO -->
+<style>
+  .veu-lang{display:inline-flex;gap:6px;padding:4px;border-radius:999px;background:rgba(108,92,231,.08);backdrop-filter:blur(4px)}
+  .veu-lang__btn{display:inline-flex;align-items:center;gap:6px;border:0;cursor:pointer;
+    font:600 14px/1 system-ui,sans-serif;color:#2d3436;background:transparent;
+    padding:7px 12px;border-radius:999px;transition:all .15s ease}
+  .veu-lang__btn:hover{background:rgba(108,92,231,.15)}
+  .veu-lang__btn[aria-current="true"]{background:#6c5ce7;color:#fff;box-shadow:0 2px 8px rgba(108,92,231,.4)}
+  .veu-lang__btn span{letter-spacing:.3px}
+  /* esconde blocos de idioma que não estão ativos (modo data-lang) */
+  [data-lang]{display:none}
+  [data-lang].veu-lang-on{display:revert}
+</style>
 
-> **Véu** dá a cada app que você escolhe uma identidade de aparelho própria e estável, para que nenhum app ligue você entre instalações ou com outros apps. O que o app vê é o mesmo pelo Java, pelo código nativo e pelo shell.
->
-> *Véu gives every app you choose its own stable device identity, so apps can't link you across installs or with each other — and what an app sees stays identical whether it asks from Java, native code or a shell command.*
+<!-- 3. SCRIPT (uma vez por página, no fim do <body>) -->
+<script>
+(function(){
+  var SUPPORTED = ['en','pt','es'];
+  var DEFAULT   = 'en';                 // padrão EN
+  var KEY = 'veu_lang';
 
-## ✨ O que faz · What it does
+  function pick(){
+    var saved = localStorage.getItem(KEY);
+    if (saved && SUPPORTED.indexOf(saved) > -1) return saved;
+    // tenta o idioma do navegador; se não suportado, cai no padrão EN
+    var nav = (navigator.language || 'en').slice(0,2).toLowerCase();
+    nav = (nav === 'pt') ? 'pt' : (nav === 'es') ? 'es' : 'en';
+    return SUPPORTED.indexOf(nav) > -1 ? nav : DEFAULT;
+  }
 
-| 🔐 Recurso | Descrição |
-|---|---|
-| **IDs por app** | Android ID, Advertising ID, App Set ID, IMEI/MEID, serial, Bluetooth, Wi-Fi, baseband — valores próprios por app, mantidos até você resetar |
-| **Perfil de aparelho** | Escolha um modelo real; brand, model, build e fingerprint acompanham (versão do Android fica real p/ não quebrar apps) |
-| **Região por app** | Fuso horário e idioma por aplicativo |
-| **📷 Fotos sem localização** | *(novo 1.0.10)* o app não recebe a localização embutida nas suas fotos |
-| **📡 Esconder sua rede** | *(novo 1.0.10)* opção para o app não enxergar seu roteador nem sua rede local |
-| **Ocultar depuração** | USB debugging, opções de desenvolvedor e flags de debug aparecem desligadas |
-| **Coerência total (Zygisk)** | Mesmos valores no nativo, no `getprop`, no `settings` e na leitura de arquivos — não só no Java |
-| **🧪 Autoteste** | Veja dentro do app exatamente o que cada app protegido enxerga |
-| **🤖 Ajuda com IA** | *(novo 1.0.10)* assistência integrada para configurar a proteção |
+  // ==== TRADUÇÕES (modo data-i18n). Preencha com os seus textos. ====
+  var I18N = {
+    en: { tagline: 'Per-app privacy for rooted Android',
+          cta: 'Try free for 1 hour', plans: 'Plans' },
+    pt: { tagline: 'Privacidade por app para Android com root',
+          cta: 'Testar grátis por 1 hora', plans: 'Planos' },
+    es: { tagline: 'Privacidad por app para Android con root',
+          cta: 'Probar gratis por 1 hora', plans: 'Planes' }
+  };
 
-## 💎 Planos · Plans
+  function apply(lang){
+    document.documentElement.setAttribute('lang', lang);
+    // modo data-i18n: substitui texto por chave
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.getAttribute('data-i18n');
+      if (I18N[lang] && I18N[lang][k] != null) el.textContent = I18N[lang][k];
+    });
+    // modo data-lang: mostra só os blocos do idioma ativo
+    document.querySelectorAll('[data-lang]').forEach(function(el){
+      el.classList.toggle('veu-lang-on', el.getAttribute('data-lang') === lang);
+    });
+    // estado dos botões
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){
+      b.setAttribute('aria-current', b.getAttribute('data-set-lang') === lang ? 'true' : 'false');
+    });
+    localStorage.setItem(KEY, lang);
+  }
 
-> Comece com **1 hora grátis**, sem cartão. Gostou? Escolha seu plano:
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-set-lang')); });
+  });
 
-| Plano | Preço (USD) | |
-|---|---|---|
-| Mensal | **$5,99** | porta de entrada |
-| Trimestral | **$13,99** | |
-| **Anual** (2 aparelhos) | **$34,99** | 🏆 **Mais escolhido** — sai por menos da metade do mensal |
-| Família (5 aparelhos) | **$54,99** | melhor por aparelho |
-| Vitalícia (2 aparelhos) | **$89,99** | pague uma vez, use pra sempre |
+  apply(pick());
+})();
+</script>
 
-👉 **Testar grátis por 1 hora:** https://veuprivacidade.com.br
+<!-- ============================================================
+  COMO USAR
 
-## 🚀 Comece em 3 passos · Get started in 3 steps
+  Modo A (recomendado p/ textos curtos) — data-i18n:
+    <h2 data-i18n="tagline">Per-app privacy for rooted Android</h2>
+    <a data-i18n="cta" href="https://veuprivacidade.com.br">Try free for 1 hour</a>
+    ...e adicione as chaves no objeto I18N acima (en/pt/es).
 
-1. **Instale** o APK da última release e ative no **LSPosed**.
-2. **Flashe** o `veu-zygisk-vX.Y.Z.zip` da **mesma versão** no seu root manager.
-3. **Reinicie**, abra o Véu, entre e escolha os apps a proteger.
+  Modo B (p/ parágrafos/blocos inteiros) — data-lang:
+    <div data-lang="en"> ...texto inglês... </div>
+    <div data-lang="pt"> ...texto português... </div>
+    <div data-lang="es"> ...texto espanhol... </div>
+    (só o bloco do idioma ativo aparece; padrão EN)
 
-> ⚠️ Sempre instale o app e o módulo Zygisk **da mesma versão** juntos.
-
-## 📋 Requisitos · Requirements
-
-- Android **8.0+** (API 26+), arm64 recomendado
-- Root (**Magisk**, **KernelSU** ou **APatch**) com **LSPosed** (libxposed API 101+)
-- Módulo **Véu Zygisk** da mesma versão (vai anexado em toda release)
-- Licença do Véu (entre dentro do app)
-
-## 📡 Canais · Channels
-
-- **Release:** builds estáveis.
-- **Pre-release:** betas. No LSPosed, ligue beta updates para recebê-los.
-
-
-
+  Os dois modos funcionam juntos. A escolha fica salva no navegador.
+  ============================================================ -->
