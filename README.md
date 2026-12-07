@@ -6,7 +6,7 @@
 <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.bahlucas_devops.veu?style=for-the-badge&label=RELEASE&labelColor=16161d&color=6c5ce7" alt="Release" /></a>
 <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/total?style=for-the-badge&label=DOWNLOADS&labelColor=16161d&color=00b894" alt="Downloads" /></a>
 <img src="https://img.shields.io/badge/ANDROID-8.0%2B-16161d?style=for-the-badge&logo=android&logoColor=3ddc84" alt="Android 8+" />
-<img src="https://img.shields.io/badge/LSPOSED-API%20101%2B-16161d?style=for-the-badge&logo=magisk&logoColor=00b894" alt="LSPosed" />
+<img src="https://img.shields.io/badge/LSPOSED%20%2F%20VECTOR-API%20101%E2%80%93102-16161d?style=for-the-badge&logo=magisk&logoColor=00b894" alt="LSPosed / Vector API 101-102" />
 <img src="https://img.shields.io/badge/ZYGISK-native-16161d?style=for-the-badge&logo=linux&logoColor=fdcb6e" alt="Zygisk" />
 
 <br/>
@@ -62,7 +62,7 @@
 ### 📋 Requirements
 
 - Android 8.0 or newer, rooted (Magisk, KernelSU or APatch)
-- LSPosed (API 101+) — Vector/JingMatrix builds work
+- LSPosed or Vector (API 101–102; targets 102, runs on 101 too)
 - Zygisk enabled for full consistency in native code
 
 ### 💳 Plans & customer area
@@ -111,7 +111,7 @@ App, site and support in English, Portuguese and Spanish. Profiles with real car
 ### 📋 Requisitos
 
 - Android 8.0 ou mais novo, com root (Magisk, KernelSU ou APatch)
-- LSPosed (API 101+) — versões Vector/JingMatrix funcionam
+- LSPosed ou Vector (API 101–102; usa a 102, roda também na 101)
 - Zygisk ligado para a coerência completa no código nativo
 
 ### 💳 Planos e área do cliente
@@ -160,7 +160,7 @@ App, site e suporte em português, inglês e espanhol. Perfis com operadoras, id
 ### 📋 Requisitos
 
 - Android 8.0 o más nuevo, con root (Magisk, KernelSU o APatch)
-- LSPosed (API 101+) — las versiones Vector/JingMatrix funcionan
+- LSPosed o Vector (API 101–102; usa la 102, también corre en 101)
 - Zygisk activado para la coherencia completa en código nativo
 
 ### 💳 Planes y área del cliente
