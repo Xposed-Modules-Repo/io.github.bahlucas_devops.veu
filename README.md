@@ -1,241 +1,186 @@
+<a id="top"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=V%C3%A9u&fontColor=ffffff&fontSize=78&desc=Per-app%20privacy%20for%20rooted%20Android%20%C2%B7%20LSPosed%20%2B%20Zygisk&descSize=18&descAlignY=70" alt="Véu" width="100%" />
-<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=V%C3%A9u&fontColor=ffffff&fontSize=84&desc=Every%20app%20thinks%20it%27s%20on%20another%20phone&descSize=20&descAlignY=72&animation=fadeIn" width="100%" alt="Véu" />
+
 <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.bahlucas_devops.veu?style=for-the-badge&label=RELEASE&labelColor=16161d&color=6c5ce7" alt="Release" /></a>
-<a href="#english"><img src="https://img.shields.io/badge/ANDROID-8.0%2B-16161d?style=for-the-badge&logo=android&logoColor=3ddc84" alt="Android 8+" /></a>
-<a href="https://github.com/LSPosed/LSPosed"><img src="https://img.shields.io/badge/LSPOSED-API%20101%2B-16161d?style=for-the-badge&logo=magisk&logoColor=00b894" alt="LSPosed" /></a>
-<a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/WEBSITE-veuprivacidade.com.br-16161d?style=for-the-badge&logo=firefoxbrowser&logoColor=0984e3" alt="Website" /></a>
-<a href="https://dash.veuprivacidade.com.br"><img src="https://img.shields.io/badge/CUSTOMER%20AREA-dash-16161d?style=for-the-badge&logo=googlechrome&logoColor=a29bfe" alt="Customer area" /></a>
- 
-<br/><br/>
- 
+<a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/total?style=for-the-badge&label=DOWNLOADS&labelColor=16161d&color=00b894" alt="Downloads" /></a>
+<img src="https://img.shields.io/badge/ANDROID-8.0%2B-16161d?style=for-the-badge&logo=android&logoColor=3ddc84" alt="Android 8+" />
+<img src="https://img.shields.io/badge/LSPOSED-API%20101%2B-16161d?style=for-the-badge&logo=magisk&logoColor=00b894" alt="LSPosed" />
+<img src="https://img.shields.io/badge/ZYGISK-native-16161d?style=for-the-badge&logo=linux&logoColor=fdcb6e" alt="Zygisk" />
+
+<br/>
+
 <a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20FREE%20FOR%201%20HOUR-no%20card%20needed-6c5ce7?style=for-the-badge&labelColor=6c5ce7&color=00b894" alt="Try free for 1 hour" /></a>
- 
+<a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-v1.0.20-16161d?style=for-the-badge&labelColor=0984e3" alt="Download" /></a>
+
 <br/><br/>
- 
-<a href="#english"><img src="https://flagcdn.com/w40/us.png" width="34" alt="English" /></a>&nbsp;&nbsp;
-<a href="#portugu%C3%AAs"><img src="https://flagcdn.com/w40/br.png" width="34" alt="Português" /></a>&nbsp;&nbsp;
-<a href="#espa%C3%B1ol"><img src="https://flagcdn.com/w40/es.png" width="34" alt="Español" /></a>
- 
+
+<b>🌐 <a href="https://veuprivacidade.com.br">veuprivacidade.com.br</a> · 👤 <a href="https://dash.veuprivacidade.com.br">Customer area</a></b>
+
+<br/>
+
+<a href="#english"><img src="https://flagcdn.com/w40/us.png" width="34" alt="US" /></a>&nbsp;&nbsp;<a href="#português"><img src="https://flagcdn.com/w40/br.png" width="34" alt="BR" /></a>&nbsp;&nbsp;<a href="#español"><img src="https://flagcdn.com/w40/es.png" width="34" alt="ES" /></a>
+
+<sub>English · Português · Español</sub>
+
 </div>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" />
-## English
- 
-> **Véu** gives every app you choose its own stable device identity, so apps can't link you across installs or with each other. What an app sees stays the same whether it asks from Java, native code or a shell command.
- 
-### What it does
- 
-| | Feature | Description |
-|:--:|---|---|
-| <img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18"/> | **Per-app identifiers** | Android ID, Advertising ID, App Set ID, IMEI/MEID, serial, Bluetooth & Wi-Fi MAC, baseband, DRM ID — own values per app, kept until you reset |
-| <img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18"/> | **Device profile** | Pick a real model; brand, model, build and fingerprint follow (Android version stays real so apps keep working) |
-| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Per-app region** | Time zone, language and **keyboard language** per app |
-| <img src="https://img.shields.io/badge/-LOC-00b894?style=flat-square" height="18"/> | **Location** | Fake or approximate location; cell towers and nearby Wi-Fi networks stay hidden |
-| <img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18"/> | **Personal data** | Contacts, calendar, calls, SMS and photos: empty, only the ones you pick, or **realistic synthetic data** matching the profile's country |
-| <img src="https://img.shields.io/badge/-CAM-d63031?style=flat-square" height="18"/> | **Camera, mic & clipboard** | Block the camera, mute the microphone, and warn or block clipboard reads (paste still works) |
-| <img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18"/> | **Trackers & network** | Block tracker domains, offline mode per app, hide your router and local network, hide the system proxy, **several proxies per app** with rotation and failover |
-| <img src="https://img.shields.io/badge/-TIME-a29bfe?style=flat-square" height="18"/> | **App clock** | The time and boot time each app reads are shifted per app, without touching the device clock |
-| <img src="https://img.shields.io/badge/-SIGN-6c5ce7?style=flat-square" height="18"/> | **Signup checks** | Google Play services, Firebase IDs, Play Integrity token, Google account and licensing answer instantly and consistently |
-| <img src="https://img.shields.io/badge/-SENS-00cec9?style=flat-square" height="18"/> | **Sensors & vitals** | Simulated sensors, battery and temperature that behave like a real phone |
-| <img src="https://img.shields.io/badge/-1.0.10-e17055?style=flat-square" height="18"/> | **Photos without location** | Strips embedded location from photos the app receives |
-| <img src="https://img.shields.io/badge/-DBG-636e72?style=flat-square" height="18"/> | **Hide debugging** | USB debugging, developer options and debug flags look off |
-| <img src="https://img.shields.io/badge/-ZYG-00b894?style=flat-square" height="18"/> | **Full consistency (Zygisk)** | Same values in native code, `getprop`, `settings` and file reads — not just Java |
-| <img src="https://img.shields.io/badge/-TEST-6c5ce7?style=flat-square" height="18"/> | **Self-test** | See exactly what each protected app reads, from inside the app |
-| <img src="https://img.shields.io/badge/-1.0.17-e17055?style=flat-square" height="18"/> | **Integrity check** | ~20 read-only checks of what an app can find out — root, Magisk traces, LSPosed/Zygisk, SELinux, system mounts, bootloader, dm-verity, hardware keystore (TEE), emulator, custom ROM — with a clear verdict |
-| <img src="https://img.shields.io/badge/-1.0.15-e17055?style=flat-square" height="18"/> | **Encrypted backups** | To a file, daily to Google Drive, or to the Véu server (up to 20 copies); the same settings on all your devices. Encrypted on the phone — nobody else can open them |
-| <img src="https://img.shields.io/badge/-AI-6c5ce7?style=flat-square" height="18"/> | **AI help** | Built-in assistance to set up protection |
-| <img src="https://img.shields.io/badge/-1.0.16-e17055?style=flat-square" height="18"/> | **Developer API** | Control profiles and backups over `adb`, protected by a token (Settings › Tools) |
- 
-### Customer area
- 
-At **[dash.veuprivacidade.com.br](https://dash.veuprivacidade.com.br)** you sign in with **email & password** or **Google** (same account as the app) and can:
- 
-- buy or renew a plan, and see your orders;
-- see your licenses and devices, and release a device to activate another;
-- download, upload, rename and delete your encrypted backups;
-- change your name and password, and end sessions on other devices.
-**Payment:** credit card or crypto (USDT on BNB Chain, Bitcoin, Litecoin).
-**Fair licensing:** a license only starts counting on its **first activation**, not when it's bought.
- 
-### Plans
- 
-Start with **1 free hour**, no card. Then:
- 
-| Plan | Price (USD) | |
-|---|:--:|---|
-| Monthly | **$5.99** | entry point |
-| Quarterly | **$13.99** | |
-| **Yearly** · 2 devices | **$34.99** | <img src="https://img.shields.io/badge/MOST%20CHOSEN-6c5ce7?style=flat-square"/> less than half the monthly rate |
-| Family · 5 devices | **$54.99** | best per device |
-| Lifetime · 2 devices | **$89.99** | pay once, use forever |
- 
-<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/START%20YOUR%20FREE%20HOUR-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
-### Get started in 3 steps
- 
-1. Install the APK from the latest release and enable it in **LSPosed**.
-2. Flash `veu-zygisk-vX.Y.Z.zip` of the **same version** in your root manager.
-3. Reboot, open Véu, sign in and choose the apps to protect.
-> **!** Always install the app and the Zygisk module of the **same version** together.
- 
-### Requirements
- 
-- Android **8.0+** (API 26+), arm64 recommended
-- Root (**Magisk**, **KernelSU** or **APatch**) with **LSPosed** (libxposed API 101+)
-- The **Véu Zygisk** module of the same version (attached to every release)
-- A Véu license (sign in inside the app)
-### Channels
- 
-- **Release:** stable builds.
-- **Pre-release:** betas. In LSPosed, turn on beta updates to receive them.
-### What Véu does NOT do
- 
-Véu protects privacy. It does **not** fake Play Integrity, key attestation or root-detection results, and it does **not** hide root, LSPosed or Zygisk. The Integrity check only **shows** what apps can detect.
- 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" />
-## Português
- 
-> O **Véu** dá a cada app que você escolhe uma identidade de aparelho própria e estável, para que nenhum app ligue você entre instalações ou com outros apps. O que o app vê é o mesmo pelo Java, pelo código nativo e pelo shell.
- 
-### O que faz
- 
-| | Recurso | Descrição |
-|:--:|---|---|
-| <img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18"/> | **IDs por app** | Android ID, ID de publicidade, App Set ID, IMEI/MEID, serial, MAC de Bluetooth e Wi-Fi, baseband, ID de DRM — valores próprios por app, mantidos até você resetar |
-| <img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18"/> | **Perfil de aparelho** | Escolha um modelo real; brand, model, build e fingerprint acompanham (versão do Android fica real p/ não quebrar apps) |
-| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Região por app** | Fuso horário, idioma e **idioma do teclado** por aplicativo |
-| <img src="https://img.shields.io/badge/-LOC-00b894?style=flat-square" height="18"/> | **Localização** | Localização falsa ou aproximada; torres de celular e redes Wi-Fi próximas ficam escondidas |
-| <img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18"/> | **Dados pessoais** | Contatos, agenda, chamadas, SMS e fotos: vazios, só os que você escolher, ou **dados sintéticos realistas** do país do perfil |
-| <img src="https://img.shields.io/badge/-CAM-d63031?style=flat-square" height="18"/> | **Câmera, microfone e área de transferência** | Bloqueia a câmera, deixa o microfone mudo e avisa ou bloqueia leituras da área de transferência (colar continua funcionando) |
-| <img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18"/> | **Rastreadores e rede** | Bloqueia domínios de rastreamento, modo offline por app, esconde roteador e rede local, esconde o proxy do sistema, **vários proxies por app** com rodízio e troca automática |
-| <img src="https://img.shields.io/badge/-TIME-a29bfe?style=flat-square" height="18"/> | **Relógio do app** | A hora e o tempo ligado que cada app lê ficam deslocados por app, sem mexer no relógio do aparelho |
-| <img src="https://img.shields.io/badge/-SIGN-6c5ce7?style=flat-square" height="18"/> | **Verificações de cadastro** | Serviços do Google Play, IDs do Firebase, token do Play Integrity, conta Google e licenciamento respondem na hora e com coerência |
-| <img src="https://img.shields.io/badge/-SENS-00cec9?style=flat-square" height="18"/> | **Sensores e sinais de vida** | Sensores, bateria e temperatura simulados que se comportam como um celular real |
-| <img src="https://img.shields.io/badge/-1.0.10-e17055?style=flat-square" height="18"/> | **Fotos sem localização** | O app não recebe a localização embutida nas suas fotos |
-| <img src="https://img.shields.io/badge/-DBG-636e72?style=flat-square" height="18"/> | **Ocultar depuração** | USB debugging, opções de desenvolvedor e flags de debug aparecem desligadas |
-| <img src="https://img.shields.io/badge/-ZYG-00b894?style=flat-square" height="18"/> | **Coerência total (Zygisk)** | Mesmos valores no nativo, no `getprop`, no `settings` e na leitura de arquivos — não só no Java |
-| <img src="https://img.shields.io/badge/-TEST-6c5ce7?style=flat-square" height="18"/> | **Autoteste** | Veja dentro do app exatamente o que cada app protegido enxerga |
-| <img src="https://img.shields.io/badge/-1.0.17-e17055?style=flat-square" height="18"/> | **Integridade** | ~20 verificações, só leitura, do que um app consegue descobrir — root, vestígios do Magisk, LSPosed/Zygisk, SELinux, montagens do sistema, bootloader, dm-verity, keystore de hardware (TEE), emulador, ROM custom — com um veredito claro |
-| <img src="https://img.shields.io/badge/-1.0.15-e17055?style=flat-square" height="18"/> | **Backups cifrados** | Em arquivo, diário no Google Drive ou no servidor do Véu (até 20 cópias); as mesmas configurações em todos os seus aparelhos. Cifrados no celular — ninguém mais abre |
-| <img src="https://img.shields.io/badge/-AI-6c5ce7?style=flat-square" height="18"/> | **Ajuda com IA** | Assistência integrada para configurar a proteção |
-| <img src="https://img.shields.io/badge/-1.0.16-e17055?style=flat-square" height="18"/> | **API para desenvolvedores** | Controle perfis e backups por `adb`, protegida por token (Ajustes › Ferramentas) |
- 
-### Área do cliente
- 
-Em **[dash.veuprivacidade.com.br](https://dash.veuprivacidade.com.br)** você entra com **e-mail e senha** ou **Google** (a mesma conta do app) e pode:
- 
-- comprar ou renovar um plano e acompanhar seus pedidos;
-- ver suas licenças e aparelhos, e liberar um aparelho para ativar outro;
-- baixar, enviar, renomear e apagar seus backups cifrados;
-- mudar nome e senha, e encerrar sessões em outros aparelhos.
-**Pagamento:** cartão de crédito ou cripto (USDT na BNB Chain, Bitcoin, Litecoin).
-**Licença justa:** a licença só começa a contar na **primeira ativação**, não na compra.
- 
-### Planos
- 
-Comece com **1 hora grátis**, sem cartão. Depois:
- 
-| Plano | Preço (USD) | |
-|---|:--:|---|
-| Mensal | **$5,99** | porta de entrada |
-| Trimestral | **$13,99** | |
-| **Anual** · 2 aparelhos | **$34,99** | <img src="https://img.shields.io/badge/MAIS%20ESCOLHIDO-6c5ce7?style=flat-square"/> menos da metade do mensal |
-| Família · 5 aparelhos | **$54,99** | melhor por aparelho |
-| Vitalícia · 2 aparelhos | **$89,99** | pague uma vez, use pra sempre |
- 
-<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/COMECE%20SUA%20HORA%20GR%C3%81TIS-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
-### Comece em 3 passos
- 
-1. Instale o APK da última release e ative no **LSPosed**.
-2. Flashe o `veu-zygisk-vX.Y.Z.zip` da **mesma versão** no seu root manager.
-3. Reinicie, abra o Véu, entre e escolha os apps a proteger.
-> **!** Sempre instale o app e o módulo Zygisk da **mesma versão** juntos.
- 
-### Requisitos
- 
-- Android **8.0+** (API 26+), arm64 recomendado
-- Root (**Magisk**, **KernelSU** ou **APatch**) com **LSPosed** (libxposed API 101+)
-- Módulo **Véu Zygisk** da mesma versão (vai anexado em toda release)
-- Licença do Véu (entre dentro do app)
-### Canais
- 
-- **Release:** builds estáveis.
-- **Pre-release:** betas. No LSPosed, ligue beta updates para recebê-los.
-### O que o Véu NÃO faz
- 
-O Véu protege privacidade. Ele **não** falsifica Play Integrity, key attestation ou resultados de detecção de root, e **não** esconde root, LSPosed ou Zygisk. A tela de Integridade só **mostra** o que os apps conseguem detectar.
- 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" />
-## Español
- 
-> **Véu** le da a cada app que elijas su propia identidad de dispositivo, estable, para que las apps no puedan vincularte entre instalaciones ni entre sí. Lo que ve una app es lo mismo desde Java, desde código nativo o desde la shell.
- 
-### Qué hace
- 
-| | Función | Descripción |
-|:--:|---|---|
-| <img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18"/> | **IDs por app** | Android ID, ID de publicidad, App Set ID, IMEI/MEID, serial, MAC de Bluetooth y Wi-Fi, baseband, ID de DRM — valores propios por app, hasta que los reinicies |
-| <img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18"/> | **Perfil de dispositivo** | Elige un modelo real; brand, model, build y fingerprint lo siguen (la versión de Android se mantiene real para no romper apps) |
-| <img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18"/> | **Región por app** | Zona horaria, idioma e **idioma del teclado** por aplicación |
-| <img src="https://img.shields.io/badge/-LOC-00b894?style=flat-square" height="18"/> | **Ubicación** | Ubicación falsa o aproximada; las torres de celular y las redes Wi-Fi cercanas quedan ocultas |
-| <img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18"/> | **Datos personales** | Contactos, agenda, llamadas, SMS y fotos: vacíos, solo los que elijas, o **datos sintéticos realistas** del país del perfil |
-| <img src="https://img.shields.io/badge/-CAM-d63031?style=flat-square" height="18"/> | **Cámara, micrófono y portapapeles** | Bloquea la cámara, silencia el micrófono y avisa o bloquea lecturas del portapapeles (pegar sigue funcionando) |
-| <img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18"/> | **Rastreadores y red** | Bloquea dominios de rastreo, modo sin conexión por app, oculta el router y la red local, oculta el proxy del sistema, **varios proxies por app** con rotación y cambio automático |
-| <img src="https://img.shields.io/badge/-TIME-a29bfe?style=flat-square" height="18"/> | **Reloj de la app** | La hora y el tiempo encendido que lee cada app se desplazan por app, sin tocar el reloj del dispositivo |
-| <img src="https://img.shields.io/badge/-SIGN-6c5ce7?style=flat-square" height="18"/> | **Verificaciones de registro** | Servicios de Google Play, IDs de Firebase, token de Play Integrity, cuenta de Google y licencias responden al instante y con coherencia |
-| <img src="https://img.shields.io/badge/-SENS-00cec9?style=flat-square" height="18"/> | **Sensores y señales de vida** | Sensores, batería y temperatura simulados que se comportan como un teléfono real |
-| <img src="https://img.shields.io/badge/-1.0.10-e17055?style=flat-square" height="18"/> | **Fotos sin ubicación** | Quita la ubicación incrustada de las fotos que recibe la app |
-| <img src="https://img.shields.io/badge/-DBG-636e72?style=flat-square" height="18"/> | **Ocultar depuración** | Depuración USB, opciones de desarrollador y flags de debug aparecen apagadas |
-| <img src="https://img.shields.io/badge/-ZYG-00b894?style=flat-square" height="18"/> | **Coherencia total (Zygisk)** | Mismos valores en nativo, `getprop`, `settings` y lectura de archivos — no solo en Java |
-| <img src="https://img.shields.io/badge/-TEST-6c5ce7?style=flat-square" height="18"/> | **Autotest** | Mira dentro de la app exactamente qué ve cada app protegida |
-| <img src="https://img.shields.io/badge/-1.0.17-e17055?style=flat-square" height="18"/> | **Integridad** | ~20 comprobaciones, solo lectura, de lo que una app puede descubrir — root, rastros de Magisk, LSPosed/Zygisk, SELinux, montajes del sistema, bootloader, dm-verity, keystore de hardware (TEE), emulador, ROM personalizada — con un veredicto claro |
-| <img src="https://img.shields.io/badge/-1.0.15-e17055?style=flat-square" height="18"/> | **Copias cifradas** | En archivo, diarias en Google Drive o en el servidor de Véu (hasta 20 copias); los mismos ajustes en todos tus dispositivos. Cifradas en el teléfono — nadie más puede abrirlas |
-| <img src="https://img.shields.io/badge/-AI-6c5ce7?style=flat-square" height="18"/> | **Ayuda con IA** | Asistencia integrada para configurar la protección |
-| <img src="https://img.shields.io/badge/-1.0.16-e17055?style=flat-square" height="18"/> | **API para desarrolladores** | Controla perfiles y copias por `adb`, protegida por token (Ajustes › Herramientas) |
- 
-### Área de cliente
- 
-En **[dash.veuprivacidade.com.br](https://dash.veuprivacidade.com.br)** entras con **correo y contraseña** o **Google** (la misma cuenta de la app) y puedes:
- 
-- comprar o renovar un plan y seguir tus pedidos;
-- ver tus licencias y dispositivos, y liberar un dispositivo para activar otro;
-- descargar, subir, renombrar y borrar tus copias cifradas;
-- cambiar tu nombre y contraseña, y cerrar sesiones en otros dispositivos.
-**Pago:** tarjeta de crédito o cripto (USDT en BNB Chain, Bitcoin, Litecoin).
-**Licencia justa:** la licencia solo empieza a contar en la **primera activación**, no en la compra.
- 
-### Planes
- 
-Empieza con **1 hora gratis**, sin tarjeta. Luego:
- 
-| Plan | Precio (USD) | |
-|---|:--:|---|
-| Mensual | **$5,99** | puerta de entrada |
-| Trimestral | **$13,99** | |
-| **Anual** · 2 dispositivos | **$34,99** | <img src="https://img.shields.io/badge/M%C3%81S%20ELEGIDO-6c5ce7?style=flat-square"/> menos de la mitad del mensual |
-| Familia · 5 dispositivos | **$54,99** | mejor por dispositivo |
-| De por vida · 2 dispositivos | **$89,99** | paga una vez, úsalo para siempre |
- 
-<div align="center"><a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/EMPIEZA%20TU%20HORA%20GRATIS-6c5ce7?style=for-the-badge&color=00b894"/></a></div>
-### Empieza en 3 pasos
- 
-1. Instala el APK de la última release y actívalo en **LSPosed**.
-2. Flashea `veu-zygisk-vX.Y.Z.zip` de la **misma versión** en tu gestor de root.
-3. Reinicia, abre Véu, inicia sesión y elige las apps a proteger.
-> **!** Instala siempre la app y el módulo Zygisk de la **misma versión** juntos.
- 
-### Requisitos
- 
-- Android **8.0+** (API 26+), arm64 recomendado
-- Root (**Magisk**, **KernelSU** o **APatch**) con **LSPosed** (libxposed API 101+)
-- El módulo **Véu Zygisk** de la misma versión (adjunto en cada release)
-- Una licencia de Véu (inicia sesión dentro de la app)
-### Canales
- 
-- **Release:** builds estables.
-- **Pre-release:** betas. En LSPosed, activa las actualizaciones beta para recibirlas.
-### Lo que Véu NO hace
- 
-Véu protege la privacidad. **No** falsifica Play Integrity, key attestation ni resultados de detección de root, y **no** oculta root, LSPosed ni Zygisk. La pantalla de Integridad solo **muestra** lo que las apps pueden detectar.
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=veuprivacidade.com.br&fontColor=ffffff&fontSize=22&fontAlignY=75" width="100%" />
- 
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" alt="" />
+
+<a id="english"></a>
+
+## <img src="https://flagcdn.com/w40/us.png" width="30" alt="US" /> English
+
+> Every app thinks it's on a different phone, in the place you choose. <b>Véu</b> gives each app its own device, location, network and data — consistent everywhere an app can look, so apps can't link you across installs or with each other.
+
+### ✨ What you get
+
+<table>
+<tr><th></th><th>Feature</th><th>What it does</th></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Whole-device mode</b></td><td>Location, cell towers and nearby Wi‑Fi networks replaced by Android itself, for <b>every</b> app — no need to pick them one by one.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>A new identity per app</b></td><td>Android ID, Advertising ID, App Set ID, IMEI/MEID, serial, Wi‑Fi & Bluetooth MAC, DRM ID — stable per app, or rotated automatically every few hours.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Real device profiles</b></td><td>Look like a real Pixel, Galaxy, Xiaomi and more: brand, model, build and fingerprint all match.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Location that moves</b></td><td>Any point on the map, approximate mode, realistic walking/biking/driving movement and a different place at night.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Travel mode</b></td><td>One tap and every app is in another country: location, time zone, language, SIM and keyboard all match.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>One proxy per app</b></td><td>Each app leaves through its own proxy with automatic failover; VPN and proxy stay hidden. Block trackers per app.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18" alt="DATA" /></td><td><b>Hide My Contacts & data</b></td><td>Apps see a realistic fictional address book, calendar, calls, SMS and photos from the profile's country — yours stay private.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SD-a29bfe?style=flat-square" height="18" alt="SD" /></td><td><b>Isolated storage</b></td><td>Photos, downloads and files of each app live in a folder of their own.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-CAM-d63031?style=flat-square" height="18" alt="CAM" /></td><td><b>Camera, mic & clipboard</b></td><td>Block per app or for the whole device in one tap; clipboard reads are warned or blocked.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SHIELD-6c5ce7?style=flat-square" height="18" alt="SHIELD" /></td><td><b>Defense against detectors</b></td><td>Root, Magisk, LSPosed and Zygisk hidden; signed defense packs keep every value consistent across Java, native code and shell.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SENS-00cec9?style=flat-square" height="18" alt="SENS" /></td><td><b>Sensors, battery & clock</b></td><td>Simulated sensors, battery and temperature that behave like a real phone; per-app clock and uptime.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9A%A1-e17055?style=flat-square" height="18" alt="⚡" /></td><td><b>Panic, disguise & tiles</b></td><td>Close (or wipe) every protected app instantly, disguise Véu as a calculator or notes, Quick Settings tiles.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SAFE-636e72?style=flat-square" height="18" alt="SAFE" /></td><td><b>Backups, diagnostics & API</b></td><td>Encrypted backups (file, Google Drive or Véu cloud), X‑Ray and integrity checks, access log, profiles and an adb API.</td></tr>
+</table>
+
+### 🚀 Get started in 3 steps
+
+1. Download the APK and the Zygisk zip from <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
+2. Install the APK, flash the Zygisk zip (Magisk, KernelSU or APatch) and enable Véu in LSPosed.
+3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 1 hour, no card.</b>
+
+### 📋 Requirements
+
+- Android 8.0 or newer, rooted (Magisk, KernelSU or APatch)
+- LSPosed (API 101+) — Vector/JingMatrix builds work
+- Zygisk enabled for full consistency in native code
+
+### 💳 Plans & customer area
+
+See plans on <a href="https://veuprivacidade.com.br">veuprivacidade.com.br</a> and manage your licenses, devices and backups at <a href="https://dash.veuprivacidade.com.br">dash.veuprivacidade.com.br</a>. Card or crypto. Your license only starts counting on first activation.
+
+### 🌍 Speaks your language
+
+App, site and support in English, Portuguese and Spanish. Profiles with real carriers, languages and time zones for dozens of countries.
+
+<p align="right"><a href="#top">⬆</a></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" alt="" />
+
+<a id="português"></a>
+
+## <img src="https://flagcdn.com/w40/br.png" width="30" alt="BR" /> Português
+
+> Cada app acha que está em outro celular, no lugar que você escolher. O <b>Véu</b> dá a cada app o próprio aparelho, localização, rede e dados — coerentes em todo lugar onde o app olha, para que os apps não liguem você entre instalações nem entre si.
+
+### ✨ O que você ganha
+
+<table>
+<tr><th></th><th>Função</th><th>O que faz</th></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Modo aparelho todo</b></td><td>Localização, torres de celular e redes Wi‑Fi trocadas pelo próprio Android para <b>todos</b> os apps, sem escolher um por um.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>Uma identidade por app</b></td><td>Android ID, ID de anúncios, App Set ID, IMEI/MEID, serial, MAC de Wi‑Fi e Bluetooth, DRM — fixos por app ou trocados sozinhos a cada X horas.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfis de aparelhos reais</b></td><td>Pareça um Pixel, Galaxy, Xiaomi e outros de verdade: marca, modelo, build e fingerprint combinam.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Localização que se move</b></td><td>Qualquer ponto do mapa, modo aproximado, movimento realista a pé, de bicicleta ou de carro e outro local à noite.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Modo viagem</b></td><td>Um toque e todos os apps estão em outro país: local, fuso, idioma, chip e teclado combinam.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>Um proxy por app</b></td><td>Cada app sai pelo seu proxy, com troca automática se cair; VPN e proxy ficam escondidos. Bloqueio de rastreadores por app.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18" alt="DATA" /></td><td><b>Ocultar Meus Contatos e dados</b></td><td>Os apps veem agenda, calendário, chamadas, SMS e fotos fictícios e realistas do país do perfil — os seus ficam guardados.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SD-a29bfe?style=flat-square" height="18" alt="SD" /></td><td><b>Armazenamento isolado</b></td><td>Fotos, downloads e arquivos de cada app ficam numa pasta só dele.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-CAM-d63031?style=flat-square" height="18" alt="CAM" /></td><td><b>Câmera, microfone e área de transferência</b></td><td>Bloqueie por app ou no aparelho todo num toque; leituras da área de transferência são avisadas ou bloqueadas.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SHIELD-6c5ce7?style=flat-square" height="18" alt="SHIELD" /></td><td><b>Defesa contra detectores</b></td><td>Root, Magisk, LSPosed e Zygisk escondidos; pacotes de defesa assinados deixam tudo coerente em Java, código nativo e shell.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SENS-00cec9?style=flat-square" height="18" alt="SENS" /></td><td><b>Sensores, bateria e relógio</b></td><td>Sensores, bateria e temperatura simulados como num celular de verdade; relógio e tempo ligado por app.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9A%A1-e17055?style=flat-square" height="18" alt="⚡" /></td><td><b>Pânico, disfarce e atalhos</b></td><td>Feche (ou apague) todos os apps protegidos na hora, disfarce o Véu de calculadora ou notas, blocos rápidos na barra.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SAFE-636e72?style=flat-square" height="18" alt="SAFE" /></td><td><b>Backup, diagnóstico e API</b></td><td>Backup cifrado (arquivo, Google Drive ou nuvem do Véu), Raio‑X e integridade, registro de acessos, perfis e API por adb.</td></tr>
+</table>
+
+### 🚀 Comece em 3 passos
+
+1. Baixe o APK e o zip do Zygisk em <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
+2. Instale o APK, instale o zip do Zygisk (Magisk, KernelSU ou APatch) e ative o Véu no LSPosed.
+3. Reinicie, abra o Véu, escolha um app e ligue o que quiser. <b>Teste grátis: 1 hora, sem cartão.</b>
+
+### 📋 Requisitos
+
+- Android 8.0 ou mais novo, com root (Magisk, KernelSU ou APatch)
+- LSPosed (API 101+) — versões Vector/JingMatrix funcionam
+- Zygisk ligado para a coerência completa no código nativo
+
+### 💳 Planos e área do cliente
+
+Veja os planos em <a href="https://veuprivacidade.com.br">veuprivacidade.com.br</a> e cuide de licenças, aparelhos e backups em <a href="https://dash.veuprivacidade.com.br">dash.veuprivacidade.com.br</a>. Cartão, Pix ou cripto. A licença só começa a contar na primeira ativação.
+
+### 🌍 Fala a sua língua
+
+App, site e suporte em português, inglês e espanhol. Perfis com operadoras, idiomas e fusos reais de dezenas de países.
+
+<p align="right"><a href="#top">⬆</a></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" alt="" />
+
+<a id="español"></a>
+
+## <img src="https://flagcdn.com/w40/es.png" width="30" alt="ES" /> Español
+
+> Cada app cree que está en otro teléfono, en el lugar que elijas. <b>Véu</b> da a cada app su propio dispositivo, ubicación, red y datos — coherentes en todo lugar donde la app mire, para que las apps no te vinculen entre instalaciones ni entre sí.
+
+### ✨ Lo que obtienes
+
+<table>
+<tr><th></th><th>Función</th><th>Qué hace</th></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Modo todo el dispositivo</b></td><td>Ubicación, antenas y redes Wi‑Fi cambiadas por el propio Android para <b>todas</b> las apps, sin elegirlas una por una.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>Una identidad por app</b></td><td>Android ID, ID de anuncios, App Set ID, IMEI/MEID, serie, MAC de Wi‑Fi y Bluetooth, DRM — fijos por app o rotados solos cada X horas.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfiles de dispositivos reales</b></td><td>Parece un Pixel, Galaxy, Xiaomi y más de verdad: marca, modelo, build y fingerprint coinciden.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Ubicación que se mueve</b></td><td>Cualquier punto del mapa, modo aproximado, movimiento realista a pie, en bici o en coche y otro lugar de noche.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Modo viaje</b></td><td>Un toque y todas las apps están en otro país: ubicación, zona horaria, idioma, chip y teclado coinciden.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>Un proxy por app</b></td><td>Cada app sale por su propio proxy, con cambio automático si cae; VPN y proxy quedan ocultos. Bloqueo de rastreadores por app.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18" alt="DATA" /></td><td><b>Ocultar Mis Contactos y datos</b></td><td>Las apps ven agenda, calendario, llamadas, SMS y fotos ficticios y realistas del país del perfil — los tuyos quedan privados.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SD-a29bfe?style=flat-square" height="18" alt="SD" /></td><td><b>Almacenamiento aislado</b></td><td>Fotos, descargas y archivos de cada app quedan en una carpeta solo suya.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-CAM-d63031?style=flat-square" height="18" alt="CAM" /></td><td><b>Cámara, micrófono y portapapeles</b></td><td>Bloquea por app o en todo el dispositivo con un toque; las lecturas del portapapeles se avisan o bloquean.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SHIELD-6c5ce7?style=flat-square" height="18" alt="SHIELD" /></td><td><b>Defensa contra detectores</b></td><td>Root, Magisk, LSPosed y Zygisk ocultos; paquetes de defensa firmados mantienen todo coherente en Java, código nativo y shell.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SENS-00cec9?style=flat-square" height="18" alt="SENS" /></td><td><b>Sensores, batería y reloj</b></td><td>Sensores, batería y temperatura simulados como en un teléfono real; reloj y tiempo encendido por app.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9A%A1-e17055?style=flat-square" height="18" alt="⚡" /></td><td><b>Pánico, disfraz y atajos</b></td><td>Cierra (o borra) todas las apps protegidas al instante, disfraza Véu de calculadora o notas, bloques rápidos.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-SAFE-636e72?style=flat-square" height="18" alt="SAFE" /></td><td><b>Copias, diagnóstico y API</b></td><td>Copias cifradas (archivo, Google Drive o nube de Véu), Rayos X e integridad, registro de accesos, perfiles y API por adb.</td></tr>
+</table>
+
+### 🚀 Empieza en 3 pasos
+
+1. Descarga el APK y el zip de Zygisk en <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
+2. Instala el APK, instala el zip de Zygisk (Magisk, KernelSU o APatch) y activa Véu en LSPosed.
+3. Reinicia, abre Véu, elige una app y activa lo que quieras. <b>Prueba gratis: 1 hora, sin tarjeta.</b>
+
+### 📋 Requisitos
+
+- Android 8.0 o más nuevo, con root (Magisk, KernelSU o APatch)
+- LSPosed (API 101+) — las versiones Vector/JingMatrix funcionan
+- Zygisk activado para la coherencia completa en código nativo
+
+### 💳 Planes y área del cliente
+
+Mira los planes en <a href="https://veuprivacidade.com.br">veuprivacidade.com.br</a> y administra licencias, dispositivos y copias en <a href="https://dash.veuprivacidade.com.br">dash.veuprivacidade.com.br</a>. Tarjeta o cripto. La licencia solo empieza a contar en la primera activación.
+
+### 🌍 Habla tu idioma
+
+App, sitio y soporte en español, inglés y portugués. Perfiles con operadoras, idiomas y zonas horarias reales de decenas de países.
+
+<p align="right"><a href="#top">⬆</a></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" alt="" />
+
+<div align="center">
+
+<b>Véu</b> — <img src="https://flagcdn.com/w40/us.png" width="18" alt="US" /> Privacy for every app · <img src="https://flagcdn.com/w40/br.png" width="18" alt="BR" /> Privacidade para cada app · <img src="https://flagcdn.com/w40/es.png" width="18" alt="ES" /> Privacidad para cada app
+
+<sub>Use Véu to protect your own privacy and follow the rules of each service you use.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="" />
+
+</div>
