@@ -32,7 +32,7 @@
 
 ## <img src="https://flagcdn.com/w40/us.png" width="30" alt="US" /> English
 
-> Every app thinks it's on a different phone, in the place you choose. <b>Véu</b> gives each app its own device, location, network and data — consistent everywhere an app can look, so apps can't link you across installs or with each other.
+> Others hide. Véu won't let them find you. Every app thinks it's on a different phone, in the place you choose. <b>Véu</b> gives each app its own device, location, network and data — consistent everywhere an app can look, so apps can't link you across installs or with each other.
 
 ### ✨ What you get
 
@@ -40,7 +40,7 @@
 <tr><th></th><th>Feature</th><th>What it does</th></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Whole-device mode</b></td><td>Location, cell towers and nearby Wi‑Fi networks replaced by Android itself, for <b>every</b> app — no need to pick them one by one.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>A new identity per app</b></td><td>Android ID, Advertising ID, App Set ID, IMEI/MEID, serial, Wi‑Fi & Bluetooth MAC, DRM ID — stable per app, or rotated automatically every few hours.</td></tr>
-<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Real device profiles</b></td><td>Look like a real Pixel, Galaxy, Xiaomi and more: brand, model, build and fingerprint all match.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Real device profiles</b></td><td>Look like a real Pixel, Galaxy, Xiaomi and more: over 6,000 real profiles, with brand, model, build and fingerprint all matching.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Location that moves</b></td><td>Any point on the map, approximate mode, realistic walking/biking/driving movement and a different place at night.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Travel mode</b></td><td>One tap and every app is in another country: location, time zone, language, SIM and keyboard all match.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>One proxy per app</b></td><td>Each app leaves through its own proxy with automatic failover; VPN and proxy stay hidden. Block trackers per app.</td></tr>
@@ -81,7 +81,7 @@ App, site and support in English, Portuguese and Spanish. Profiles with real car
 
 ## <img src="https://flagcdn.com/w40/br.png" width="30" alt="BR" /> Português
 
-> Cada app acha que está em outro celular, no lugar que você escolher. O <b>Véu</b> dá a cada app o próprio aparelho, localização, rede e dados — coerentes em todo lugar onde o app olha, para que os apps não liguem você entre instalações nem entre si.
+> Outros escondem. O Véu não deixa te acharem. Cada app acha que está em outro celular, no lugar que você escolher. O <b>Véu</b> dá a cada app o próprio aparelho, localização, rede e dados — coerentes em todo lugar onde o app olha, para que os apps não liguem você entre instalações nem entre si.
 
 ### ✨ O que você ganha
 
@@ -89,7 +89,7 @@ App, site and support in English, Portuguese and Spanish. Profiles with real car
 <tr><th></th><th>Função</th><th>O que faz</th></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Modo aparelho todo</b></td><td>Localização, torres de celular e redes Wi‑Fi trocadas pelo próprio Android para <b>todos</b> os apps, sem escolher um por um.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>Uma identidade por app</b></td><td>Android ID, ID de anúncios, App Set ID, IMEI/MEID, serial, MAC de Wi‑Fi e Bluetooth, DRM — fixos por app ou trocados sozinhos a cada X horas.</td></tr>
-<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfis de aparelhos reais</b></td><td>Pareça um Pixel, Galaxy, Xiaomi e outros de verdade: marca, modelo, build e fingerprint combinam.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfis de aparelhos reais</b></td><td>Pareça um Pixel, Galaxy, Xiaomi e outros de verdade: mais de 6 mil perfis reais, com marca, modelo, build e fingerprint combinando.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Localização que se move</b></td><td>Qualquer ponto do mapa, modo aproximado, movimento realista a pé, de bicicleta ou de carro e outro local à noite.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Modo viagem</b></td><td>Um toque e todos os apps estão em outro país: local, fuso, idioma, chip e teclado combinam.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>Um proxy por app</b></td><td>Cada app sai pelo seu proxy, com troca automática se cair; VPN e proxy ficam escondidos. Bloqueio de rastreadores por app.</td></tr>
@@ -130,7 +130,7 @@ App, site e suporte em português, inglês e espanhol. Perfis com operadoras, id
 
 ## <img src="https://flagcdn.com/w40/es.png" width="30" alt="ES" /> Español
 
-> Cada app cree que está en otro teléfono, en el lugar que elijas. <b>Véu</b> da a cada app su propio dispositivo, ubicación, red y datos — coherentes en todo lugar donde la app mire, para que las apps no te vinculen entre instalaciones ni entre sí.
+> Otros esconden. Véu no deja que te encuentren. Cada app cree que está en otro teléfono, en el lugar que elijas. <b>Véu</b> da a cada app su propio dispositivo, ubicación, red y datos — coherentes en todo lugar donde la app mire, para que las apps no te vinculen entre instalaciones ni entre sí.
 
 ### ✨ Lo que obtienes
 
@@ -138,7 +138,7 @@ App, site e suporte em português, inglês e espanhol. Perfis com operadoras, id
 <tr><th></th><th>Función</th><th>Qué hace</th></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Modo todo el dispositivo</b></td><td>Ubicación, antenas y redes Wi‑Fi cambiadas por el propio Android para <b>todas</b> las apps, sin elegirlas una por una.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>Una identidad por app</b></td><td>Android ID, ID de anuncios, App Set ID, IMEI/MEID, serie, MAC de Wi‑Fi y Bluetooth, DRM — fijos por app o rotados solos cada X horas.</td></tr>
-<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfiles de dispositivos reales</b></td><td>Parece un Pixel, Galaxy, Xiaomi y más de verdad: marca, modelo, build y fingerprint coinciden.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfiles de dispositivos reales</b></td><td>Parece un Pixel, Galaxy, Xiaomi y más de verdad: más de 6 mil perfiles reales, con marca, modelo, build y fingerprint coincidiendo.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Ubicación que se mueve</b></td><td>Cualquier punto del mapa, modo aproximado, movimiento realista a pie, en bici o en coche y otro lugar de noche.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Modo viaje</b></td><td>Un toque y todas las apps están en otro país: ubicación, zona horaria, idioma, chip y teclado coinciden.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>Un proxy por app</b></td><td>Cada app sale por su propio proxy, con cambio automático si cae; VPN y proxy quedan ocultos. Bloqueo de rastreadores por app.</td></tr>
