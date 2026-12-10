@@ -1,0 +1,106 @@
+name: Triage
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  issues: write
+  contents: read
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const { owner, repo } = context.repo;
+            const num = issue.number;
+            let body = issue.body || '';
+
+            // --- privacy: redact personal data before anyone reads it ---
+            const rules = [
+              [/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, '[e-mail removido]'],
+              [/\b\d{3}\.\d{3}\.\d{3}-\d{2}\b/g, '[CPF removido]'],
+              [/\+?\b55\s?\(?\d{2}\)?\s?9?\d{4}-?\d{4}\b/g, '[telefone removido]'],
+              [/((?:licen[cç]a|license|licencia|chave|key|clave)\s*[:=]?\s*)[A-Za-z0-9][A-Za-z0-9-]{11,}/gi, '$1[chave removida]'],
+            ];
+            let redacted = body;
+            for (const [re, rep] of rules) redacted = redacted.replace(re, rep);
+            const didRedact = redacted !== body;
+            if (didRedact) {
+              await github.rest.issues.update({ owner, repo, issue_number: num, body: redacted });
+              body = redacted;
+            }
+
+            // --- parse issue form sections (### Heading \n\n value) ---
+            const field = (needle) => {
+              const re = new RegExp('###[^\\n]*' + needle + '[^\\n]*\\n+([\\s\\S]*?)(?=\\n###|$)', 'i');
+              const m = body.match(re);
+              const v = m ? m[1].trim() : '';
+              return v === '_No response_' ? '' : v;
+            };
+            const lang = /English/.test(field('Idioma')) ? 'en' : /Español/.test(field('Idioma')) ? 'es' : 'pt';
+            const labels = new Set([`lang-${lang}`]);
+
+            const comps = field('Componentes');
+            if (/\[x\] App Véu/i.test(comps)) labels.add('comp-app');
+            if (/\[x\] Véu Zygisk/i.test(comps)) labels.add('comp-zygisk');
+            if (/\[x\] Véu Sistema/i.test(comps)) labels.add('comp-sistema');
+            if (/\[x\] Véu Autoteste/i.test(comps)) labels.add('comp-autoteste');
+
+            // --- old version check against latest release ---
+            const reported = (field('Versão do Véu').match(/\d+(\.\d+)+/) || [])[0];
+            let latest = null;
+            try {
+              const rel = await github.rest.repos.getLatestRelease({ owner, repo });
+              latest = (rel.data.tag_name.match(/\d+(\.\d+)+/) || [])[0] || null;
+            } catch (e) { /* no releases yet */ }
+            const older = (a, b) => {
+              const x = a.split('.').map(Number), y = b.split('.').map(Number);
+              for (let i = 0; i < Math.max(x.length, y.length); i++) {
+                if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) < (y[i] || 0);
+              }
+              return false;
+            };
+            const isOld = reported && latest && older(reported, latest);
+            if (isOld) labels.add('versão-antiga');
+
+            // --- auto title for compat reports left as bare prefix ---
+            if (/^\[Compat\]\s*$/.test(issue.title)) {
+              const app = field('Nome do app'), pkg = field('Play Store'), ver = field('Versão do app');
+              if (app) await github.rest.issues.update({ owner, repo, issue_number: num,
+                title: `[Compat] ${app}${pkg ? ` (${pkg.replace(/^https?:\/\/\S*id=/, '').split('&')[0]})` : ''}${ver ? ` v${ver}` : ''}` });
+            }
+
+            await github.rest.issues.addLabels({ owner, repo, issue_number: num, labels: [...labels] });
+
+            if (context.payload.action !== 'opened') return;
+
+            const T = {
+              pt: {
+                hi: `Oi @${issue.user.login}, obrigado pelo report! 💜`,
+                next: 'A equipe do Véu vai analisar e você recebe notificação aqui a cada atualização.',
+                old: `⚠️ Você está na **${reported}** e a versão mais recente é a **${latest}**. Atualize e veja se o problema continua, isso acelera muito a análise.`,
+                red: '🔒 Removemos automaticamente dados pessoais (e-mail, CPF, telefone ou chave) do seu texto, pois esta página é pública.',
+                tip: 'Dica: reaja com 👍 nas issues que também afetam você. As mais votadas têm prioridade.',
+              },
+              en: {
+                hi: `Hi @${issue.user.login}, thanks for the report! 💜`,
+                next: 'The Véu team will review it and you will be notified here on every update.',
+                old: `⚠️ You are on **${reported}** and the latest version is **${latest}**. Please update and check if it still happens, it speeds things up a lot.`,
+                red: '🔒 We automatically removed personal data (e-mail, ID, phone or key) from your text, since this page is public.',
+                tip: 'Tip: react with 👍 on issues that affect you too. The most voted ones get priority.',
+              },
+              es: {
+                hi: `¡Hola @${issue.user.login}, gracias por el reporte! 💜`,
+                next: 'El equipo de Véu lo revisará y recibirás una notificación aquí con cada novedad.',
+                old: `⚠️ Usas la **${reported}** y la versión más reciente es la **${latest}**. Actualiza y comprueba si sigue pasando, acelera mucho la revisión.`,
+                red: '🔒 Eliminamos automáticamente datos personales (e-mail, documento, teléfono o clave) de tu texto, porque esta página es pública.',
+                tip: 'Consejo: reacciona con 👍 en los reportes que también te afectan. Los más votados tienen prioridad.',
+              },
+            }[lang];
+            const parts = [T.hi, T.next];
+            if (isOld) parts.push(T.old);
+            if (didRedact) parts.push(T.red);
+            parts.push(`> ${T.tip}`);
+            await github.rest.issues.createComment({ owner, repo, issue_number: num, body: parts.join('\n\n') });

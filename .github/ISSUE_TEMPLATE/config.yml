@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Dúvidas e conversa · Questions & chat · Preguntas
+    url: https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/discussions
+    about: Dúvidas gerais, dicas e conversa com a comunidade. · General questions, tips and community chat. · Preguntas generales y comunidad.
+  - name: 🔑 Licença, pagamento e conta · License, payment & account · Licencia y pago
+    url: https://dash.veuprivacidade.com.br
+    about: Resolva no painel do cliente, nunca em público. · Handle it in the customer dashboard, never in public. · Resuélvelo en el panel del cliente, nunca en público.

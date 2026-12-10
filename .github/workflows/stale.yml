@@ -1,0 +1,27 @@
+name: Close unanswered issues
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          only-labels: aguardando-resposta
+          days-before-issue-stale: 14
+          days-before-issue-close: 7
+          days-before-pr-stale: -1
+          days-before-pr-close: -1
+          stale-issue-label: aguardando-resposta
+          remove-stale-when-updated: true
+          labels-to-remove-when-unstale: aguardando-resposta
+          stale-issue-message: |
+            ⏳ Ainda precisamos da sua resposta. Sem retorno em 7 dias, esta issue será fechada (você pode reabrir quando quiser).
+            ⏳ We still need your reply. Without it in 7 days this issue will be closed (you can reopen anytime).
+            ⏳ Aún necesitamos tu respuesta. Sin ella en 7 días se cerrará (puedes reabrirla cuando quieras).
+          close-issue-message: |
+            🔒 Fechada por falta de resposta. Responda aqui para reabrir. · Closed for lack of reply, comment to reopen. · Cerrada por falta de respuesta, comenta para reabrir.

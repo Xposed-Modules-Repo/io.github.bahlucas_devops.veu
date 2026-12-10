@@ -1,0 +1,118 @@
+name: 📱 App detecta ou quebra · App compatibility · Compatibilidad de apps
+description: Um app específico detecta root/Véu, fecha ou quebra. · A specific app detects root/Véu or breaks. · Una app detecta root/Véu o falla.
+title: "[Compat] "
+labels: ["compatibilidade", "triagem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![Véu · Compat](https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/HEAD/.github/assets/banner-compat.png)
+
+        Bancos, jogos, apps de governo, streaming... · Banking, games, government, streaming... · Bancos, juegos, gobierno, streaming...
+
+        > [!WARNING]
+        > **Nunca cole chave de licença, e-mail, CPF ou dados pessoais. Esta página é pública.**
+        > Never paste your license key, e-mail or personal data. This page is public.
+        > Nunca pegues tu clave de licencia ni datos personales. Esta página es pública.
+  - type: dropdown
+    id: lang
+    attributes:
+      label: 🌐 Idioma · Language · Idioma
+      description: Respondemos no idioma escolhido. · We reply in the chosen language. · Respondemos en el idioma elegido.
+      options:
+        - Português
+        - English
+        - Español
+    validations:
+      required: true
+  - type: input
+    id: app_name
+    attributes:
+      label: 🏷️ Nome do app · App name · Nombre de la app
+      placeholder: "Banco X"
+    validations:
+      required: true
+  - type: input
+    id: app_link
+    attributes:
+      label: 🔗 Link da Play Store ou pacote · Play Store link or package · Enlace o paquete
+      placeholder: "com.exemplo.banco"
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: 🔢 Versão do app · App version · Versión de la app
+    validations:
+      required: true
+  - type: input
+    id: veu_version
+    attributes:
+      label: 📦 Versão do Véu · Véu version · Versión de Véu
+      description: Configurações › Sobre · Settings › About · Ajustes › Acerca de
+      placeholder: "1.0.32"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 📱 Aparelho e Android · Device & Android · Dispositivo y Android
+      placeholder: "Redmi Note 12 · Android 14 (HyperOS 1.0)"
+    validations:
+      required: true
+  - type: dropdown
+    id: root
+    attributes:
+      label: 🔓 Root
+      options:
+        - Magisk
+        - KernelSU
+        - KernelSU Next
+        - APatch
+        - Outro · Other · Otro
+    validations:
+      required: true
+  - type: dropdown
+    id: framework
+    attributes:
+      label: 🧩 Framework Xposed
+      options:
+        - LSPosed (JingMatrix)
+        - LSPosed (oficial · official)
+        - Vector
+        - Outro · Other · Otro
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: 🩺 O que acontece? · What happens? · ¿Qué pasa?
+      options:
+        - Detecta root ou modificação · Detects root/modification · Detecta root o modificación
+        - Fecha ao abrir · Crashes on launch · Se cierra al abrir
+        - Trava numa tela · Freezes on a screen · Se congela
+        - Uma função não funciona · A feature fails · Una función falla
+        - Outro · Other · Otro
+    validations:
+      required: true
+  - type: dropdown
+    id: worked_before
+    attributes:
+      label: ⏪ Já funcionou antes? · Did it work before? · ¿Funcionaba antes?
+      options:
+        - Sim, parou após atualizar o Véu · Yes, broke after a Véu update · Sí, tras actualizar Véu
+        - Sim, parou após atualizar o app · Yes, broke after an app update · Sí, tras actualizar la app
+        - Nunca funcionou · Never worked · Nunca funcionó
+        - Não sei · Don't know · No sé
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: 🖼️ Mensagem de erro ou print · Error message or screenshot · Mensaje de error o captura
+  - type: textarea
+    id: autoteste
+    attributes:
+      label: 🧪 Resultado do Véu Autoteste · Autoteste result · Resultado de Autoteste
+      description: Rode o Véu Autoteste e cole o resumo. · Run Véu Autoteste and paste the summary. · Ejecuta Véu Autoteste y pega el resumen.
+      render: shell
