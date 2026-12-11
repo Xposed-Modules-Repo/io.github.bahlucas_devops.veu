@@ -12,7 +12,7 @@
 <br/>
 
 <a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20FREE%20FOR%201%20HOUR-no%20card%20needed-6c5ce7?style=for-the-badge&labelColor=6c5ce7&color=00b894" alt="Try free for 1 hour" /></a>
-<a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-v1.0.35-16161d?style=for-the-badge&labelColor=0984e3" alt="Download" /></a>
+<a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-v1.0.36-16161d?style=for-the-badge&labelColor=0984e3" alt="Download" /></a>
 
 <br/><br/>
 
