@@ -73,6 +73,10 @@ See plans on <a href="https://veuprivacidade.com.br">veuprivacidade.com.br</a> a
 
 App, site and support in English, Portuguese and Spanish. Profiles with real carriers, languages and time zones for dozens of countries.
 
+### 💬 Found a bug or have an idea?
+
+Report bugs, request features and check app compatibility at <a href="https://github.com/bahlucas-devops/veu-suporte">Véu Support</a>. Every report is read, and the most-voted ideas ship first.
+
 <p align="right"><a href="#top">⬆</a></p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" alt="" />
@@ -122,6 +126,10 @@ Veja os planos em <a href="https://veuprivacidade.com.br">veuprivacidade.com.br<
 
 App, site e suporte em português, inglês e espanhol. Perfis com operadoras, idiomas e fusos reais de dezenas de países.
 
+### 💬 Achou um bug ou tem uma ideia?
+
+Reporte bugs, peça funcionalidades e veja a compatibilidade de apps no <a href="https://github.com/bahlucas-devops/veu-suporte">Suporte do Véu</a>. A gente lê tudo, e as ideias mais votadas saem primeiro.
+
 <p align="right"><a href="#top">⬆</a></p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" alt="" />
@@ -170,6 +178,10 @@ Mira los planes en <a href="https://veuprivacidade.com.br">veuprivacidade.com.br
 ### 🌍 Habla tu idioma
 
 App, sitio y soporte en español, inglés y portugués. Perfiles con operadoras, idiomas y zonas horarias reales de decenas de países.
+
+### 💬 ¿Encontraste un bug o tienes una idea?
+
+Reporta errores, pide funciones y mira la compatibilidad en <a href="https://github.com/bahlucas-devops/veu-suporte">Soporte de Véu</a>. Leemos todo, y las ideas más votadas salen primero.
 
 <p align="right"><a href="#top">⬆</a></p>
 
