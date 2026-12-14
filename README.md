@@ -57,7 +57,7 @@
 
 1. Download the APK and the Zygisk zip from <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
 2. Install the APK, flash the Zygisk zip (Magisk, KernelSU or APatch) and enable Véu in LSPosed.
-3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 1 hour, no card.</b>
+3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 15 minutes, no card.</b>
 
 ### 📋 Requirements
 
