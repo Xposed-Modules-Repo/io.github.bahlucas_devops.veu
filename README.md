@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20FREE%20FOR%201%20HOUR-no%20card%20needed-6c5ce7?style=for-the-badge&labelColor=6c5ce7&color=00b894" alt="Try free for 1 hour" /></a>
+<a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20FREE%20FOR%2015%20MIN-no%20card%20needed-6c5ce7?style=for-the-badge&labelColor=6c5ce7&color=00b894" alt="Try free for 15 minutes" /></a>
 <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-v1.0.38-16161d?style=for-the-badge&labelColor=0984e3" alt="Download" /></a>
 
 <br/><br/>
@@ -40,9 +40,10 @@
 <tr><th></th><th>Feature</th><th>What it does</th></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Whole-device mode</b></td><td>Location, cell towers and nearby Wi‑Fi networks replaced by Android itself, for <b>every</b> app — no need to pick them one by one.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>A new identity per app</b></td><td>Android ID, Advertising ID, App Set ID, IMEI/MEID, serial, Wi‑Fi & Bluetooth MAC, DRM ID — stable per app, or rotated automatically every few hours.</td></tr>
-<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Real device profiles</b></td><td>Look like a real Pixel, Galaxy, Xiaomi and more: over 6,000 real profiles, with brand, model, build and fingerprint all matching.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Real device profiles</b></td><td>Look like a real Pixel, Galaxy, Xiaomi and more: 20,000 real profiles, with brand, model, build and fingerprint all matching.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Location that moves</b></td><td>Any point on the map, approximate mode, realistic walking/biking/driving movement and a different place at night.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Travel mode</b></td><td>One tap and every app is in another country: location, time zone, language, SIM and keyboard all match.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Detect country from the internet</b></td><td>One tap reads the country of your connection and sets language, carrier and location to match.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>One proxy per app</b></td><td>Each app leaves through its own proxy with automatic failover; VPN and proxy stay hidden. Block trackers per app.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18" alt="DATA" /></td><td><b>Hide My Contacts & data</b></td><td>Apps see a realistic fictional address book, calendar, calls, SMS and photos from the profile's country — yours stay private.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-SD-a29bfe?style=flat-square" height="18" alt="SD" /></td><td><b>Isolated storage</b></td><td>Photos, downloads and files of each app live in a folder of their own.</td></tr>
@@ -57,7 +58,7 @@
 
 1. Download the APK and the Zygisk zip from <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
 2. Install the APK, flash the Zygisk zip (Magisk, KernelSU or APatch) and enable Véu in LSPosed.
-3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 1 hour, no card.</b>
+3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 15 minutes, no card.</b>
 
 ### 📋 Requirements
 
@@ -93,9 +94,10 @@ Report bugs, request features and check app compatibility at <a href="https://gi
 <tr><th></th><th>Função</th><th>O que faz</th></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Modo aparelho todo</b></td><td>Localização, torres de celular e redes Wi‑Fi trocadas pelo próprio Android para <b>todos</b> os apps, sem escolher um por um.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>Uma identidade por app</b></td><td>Android ID, ID de anúncios, App Set ID, IMEI/MEID, serial, MAC de Wi‑Fi e Bluetooth, DRM — fixos por app ou trocados sozinhos a cada X horas.</td></tr>
-<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfis de aparelhos reais</b></td><td>Pareça um Pixel, Galaxy, Xiaomi e outros de verdade: mais de 6 mil perfis reais, com marca, modelo, build e fingerprint combinando.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfis de aparelhos reais</b></td><td>Pareça um Pixel, Galaxy, Xiaomi e outros de verdade: 20 mil perfis reais, com marca, modelo, build e fingerprint combinando.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Localização que se move</b></td><td>Qualquer ponto do mapa, modo aproximado, movimento realista a pé, de bicicleta ou de carro e outro local à noite.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Modo viagem</b></td><td>Um toque e todos os apps estão em outro país: local, fuso, idioma, chip e teclado combinam.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Detectar país pela internet</b></td><td>Um toque lê o país da sua conexão e ajusta idioma, operadora e localização para combinar.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>Um proxy por app</b></td><td>Cada app sai pelo seu proxy, com troca automática se cair; VPN e proxy ficam escondidos. Bloqueio de rastreadores por app.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18" alt="DATA" /></td><td><b>Ocultar Meus Contatos e dados</b></td><td>Os apps veem agenda, calendário, chamadas, SMS e fotos fictícios e realistas do país do perfil — os seus ficam guardados.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-SD-a29bfe?style=flat-square" height="18" alt="SD" /></td><td><b>Armazenamento isolado</b></td><td>Fotos, downloads e arquivos de cada app ficam numa pasta só dele.</td></tr>
@@ -110,7 +112,7 @@ Report bugs, request features and check app compatibility at <a href="https://gi
 
 1. Baixe o APK e o zip do Zygisk em <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
 2. Instale o APK, instale o zip do Zygisk (Magisk, KernelSU ou APatch) e ative o Véu no LSPosed.
-3. Reinicie, abra o Véu, escolha um app e ligue o que quiser. <b>Teste grátis: 1 hora, sem cartão.</b>
+3. Reinicie, abra o Véu, escolha um app e ligue o que quiser. <b>Teste grátis: 15 minutos, sem cartão.</b>
 
 ### 📋 Requisitos
 
@@ -146,9 +148,10 @@ Reporte bugs, peça funcionalidades e veja a compatibilidade de apps no <a href=
 <tr><th></th><th>Función</th><th>Qué hace</th></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Modo todo el dispositivo</b></td><td>Ubicación, antenas y redes Wi‑Fi cambiadas por el propio Android para <b>todas</b> las apps, sin elegirlas una por una.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-ID-6c5ce7?style=flat-square" height="18" alt="ID" /></td><td><b>Una identidad por app</b></td><td>Android ID, ID de anuncios, App Set ID, IMEI/MEID, serie, MAC de Wi‑Fi y Bluetooth, DRM — fijos por app o rotados solos cada X horas.</td></tr>
-<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfiles de dispositivos reales</b></td><td>Parece un Pixel, Galaxy, Xiaomi y más de verdad: más de 6 mil perfiles reales, con marca, modelo, build y fingerprint coincidiendo.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-HW-0984e3?style=flat-square" height="18" alt="HW" /></td><td><b>Perfiles de dispositivos reales</b></td><td>Parece un Pixel, Galaxy, Xiaomi y más de verdad: 20 mil perfiles reales, con marca, modelo, build y fingerprint coincidiendo.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-GEO-00b894?style=flat-square" height="18" alt="GEO" /></td><td><b>Ubicación que se mueve</b></td><td>Cualquier punto del mapa, modo aproximado, movimiento realista a pie, en bici o en coche y otro lugar de noche.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-%E2%9C%88-00cec9?style=flat-square" height="18" alt="✈" /></td><td><b>Modo viaje</b></td><td>Un toque y todas las apps están en otro país: ubicación, zona horaria, idioma, chip y teclado coinciden.</td></tr>
+<tr><td align="center"><img src="https://img.shields.io/badge/-NEW-e17055?style=flat-square" height="18" alt="NEW" /></td><td><b>Detectar país por internet</b></td><td>Un toque lee el país de tu conexión y ajusta idioma, operadora y ubicación para que coincidan.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-NET-0984e3?style=flat-square" height="18" alt="NET" /></td><td><b>Un proxy por app</b></td><td>Cada app sale por su propio proxy, con cambio automático si cae; VPN y proxy quedan ocultos. Bloqueo de rastreadores por app.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-DATA-fdcb6e?style=flat-square" height="18" alt="DATA" /></td><td><b>Ocultar Mis Contactos y datos</b></td><td>Las apps ven agenda, calendario, llamadas, SMS y fotos ficticios y realistas del país del perfil — los tuyos quedan privados.</td></tr>
 <tr><td align="center"><img src="https://img.shields.io/badge/-SD-a29bfe?style=flat-square" height="18" alt="SD" /></td><td><b>Almacenamiento aislado</b></td><td>Fotos, descargas y archivos de cada app quedan en una carpeta solo suya.</td></tr>
@@ -163,7 +166,7 @@ Reporte bugs, peça funcionalidades e veja a compatibilidade de apps no <a href=
 
 1. Descarga el APK y el zip de Zygisk en <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
 2. Instala el APK, instala el zip de Zygisk (Magisk, KernelSU o APatch) y activa Véu en LSPosed.
-3. Reinicia, abre Véu, elige una app y activa lo que quieras. <b>Prueba gratis: 1 hora, sin tarjeta.</b>
+3. Reinicia, abre Véu, elige una app y activa lo que quieras. <b>Prueba gratis: 15 minutos, sin tarjeta.</b>
 
 ### 📋 Requisitos
 
