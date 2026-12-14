@@ -9,7 +9,10 @@
 |---|---|
 | **Identifiers** | Android ID, Advertising ID, App Set ID, IMEI/MEID, serial, Wi-Fi & Bluetooth |
 | **Device profile** | Brand, model, build and fingerprint of a real device |
-| **Region** | Time zone and language, per app |
+| **Location and region** | Any point on the map, plus time zone, language, carrier and SIM, per app |
+| **Network** | One proxy per app, VPN hidden, trackers blocked |
+| **Personal data** | Fictional contacts, calendar, calls, SMS and photos |
+| **Whole-device mode** | Location, cell towers and Wi-Fi replaced for every app |
 | **Consistency** | The same values in **Java, native code and the shell** (Zygisk) |
  
 > One device. A thousand identities. Each app sees only what you allow.
