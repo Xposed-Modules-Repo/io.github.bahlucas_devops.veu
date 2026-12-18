@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20FREE%20FOR%2015%20MIN-no%20card%20needed-6c5ce7?style=for-the-badge&labelColor=6c5ce7&color=00b894" alt="Try free for 15 minutes" /></a>
+<a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20FREE%20FOR%2024%20HOURS-no%20card%20needed-6c5ce7?style=for-the-badge&labelColor=6c5ce7&color=00b894" alt="Try free for 24 hours" /></a>
 <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-v1.0.42-16161d?style=for-the-badge&labelColor=0984e3" alt="Download" /></a>
 
 <br/><br/>
@@ -60,7 +60,7 @@
 
 1. Download the APK and the Zygisk zip from <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
 2. Install the APK, flash the Zygisk zip (Magisk, KernelSU or APatch) and enable Véu in LSPosed.
-3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 15 minutes, no card.</b>
+3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 24 hours, no card.</b>
 
 ### 📋 Requirements
 
@@ -116,7 +116,7 @@ Report bugs, request features and check app compatibility at <a href="https://gi
 
 1. Baixe o APK e o zip do Zygisk em <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
 2. Instale o APK, instale o zip do Zygisk (Magisk, KernelSU ou APatch) e ative o Véu no LSPosed.
-3. Reinicie, abra o Véu, escolha um app e ligue o que quiser. <b>Teste grátis: 15 minutos, sem cartão.</b>
+3. Reinicie, abra o Véu, escolha um app e ligue o que quiser. <b>Teste grátis: 24 horas, sem cartão.</b>
 
 ### 📋 Requisitos
 
@@ -172,7 +172,7 @@ Reporte bugs, peça funcionalidades e veja a compatibilidade de apps no <a href=
 
 1. Descarga el APK y el zip de Zygisk en <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
 2. Instala el APK, instala el zip de Zygisk (Magisk, KernelSU o APatch) y activa Véu en LSPosed.
-3. Reinicia, abre Véu, elige una app y activa lo que quieras. <b>Prueba gratis: 15 minutos, sin tarjeta.</b>
+3. Reinicia, abre Véu, elige una app y activa lo que quieras. <b>Prueba gratis: 24 horas, sin tarjeta.</b>
 
 ### 📋 Requisitos
 
