@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20FREE%20FOR%2024%20HOURS-no%20card%20needed-6c5ce7?style=for-the-badge&labelColor=6c5ce7&color=00b894" alt="Try free for 24 hours" /></a>
+<a href="https://veuprivacidade.com.br"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY%20FREE%20FOR%2024%20HOURS-no%20card%20needed-6c5ce7?style=for-the-badge&labelColor=6c5ce7&color=00b894" alt="Try free for 15 minutes" /></a>
 <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20DOWNLOAD-v1.0.42-16161d?style=for-the-badge&labelColor=0984e3" alt="Download" /></a>
 
 <br/><br/>
@@ -60,7 +60,7 @@
 
 1. Download the APK and the Zygisk zip from <a href="https://github.com/Xposed-Modules-Repo/io.github.bahlucas_devops.veu/releases/latest"><b>Releases</b></a>.
 2. Install the APK, flash the Zygisk zip (Magisk, KernelSU or APatch) and enable Véu in LSPosed.
-3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 24 hours, no card.</b>
+3. Reboot, open Véu, pick an app and turn on what you want. <b>Free trial: 15 minutes, no card.</b>
 
 ### 📋 Requirements
 
