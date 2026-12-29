@@ -28,16 +28,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" alt="" />
 
-<div align="center">
-
-<img src="https://flagcdn.com/w40/us.png" width="22" alt="US" /> ⚡ <b>24-hour flash offer:</b> Lifetime <b>$201</b> (from $299) with <b>VCam + DeepFake</b> included + closed beta testers group — 24 h only.<br/>
-<img src="https://flagcdn.com/w40/br.png" width="22" alt="BR" /> ⚡ <b>Oferta relâmpago de 24 h:</b> Vitalícia <b>$201</b> (de $299) com <b>VCam + DeepFake</b> inclusos + grupo fechado de testadores beta — só 24 h.<br/>
-<img src="https://flagcdn.com/w40/es.png" width="22" alt="ES" /> ⚡ <b>Oferta relámpago de 24 h:</b> Vitalicia <b>$201</b> (antes $299) con <b>VCam + DeepFake</b> incluidos + grupo cerrado de testers beta — solo 24 h.
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6c5ce7&height=2&width=100%25" width="100%" alt="" />
-
 <a id="english"></a>
 
 ## <img src="https://flagcdn.com/w40/us.png" width="30" alt="US" /> English
